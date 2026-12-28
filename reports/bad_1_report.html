@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>ABI Analyzer Report</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 30px; background: #f4f6f8; }
+  h1 { color: #2c3e50; }
+  .summary { background: #ffffff; padding: 15px; border-radius: 8px;
+              box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 20px; }
+  .func { background: #ffffff; padding: 15px; margin: 15px 0;
+           border-left: 6px solid #3498db; border-radius: 6px;
+           box-shadow: 0 2px 4px rgba(0,0,0,0.08); }
+  .func.risky { border-left-color: #e74c3c; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 12px;
+            color: white; font-weight: bold; font-size: 0.85em; }
+  .safe { background: #27ae60; }
+  .risky-badge { background: #e74c3c; }
+  .violation { color: #c0392b; margin: 4px 0; }
+  .compliant { color: #27ae60; font-weight: bold; }
+  small { color: #7f8c8d; }
+</style>
+</head>
+<body>
+<h1>AI-Based Assembly Calling-Convention Analyzer</h1>
+<div class="summary">
+  <b>File:</b> samples/bad_1.s<br>
+  <b>Date:</b> 2026-12-29 01:36:54<br>
+  <b>Total functions:</b> 1 &nbsp;|&nbsp;
+  <span style="color:#27ae60;"><b>Safe:</b> 0</span> &nbsp;|&nbsp;
+  <span style="color:#e74c3c;"><b>Risky:</b> 1</span>
+</div>
+
+<div class="func risky">
+  <h3>bad_function <span class='badge risky-badge'>RISKY</span></h3>
+  <small>Instructions: 7 &nbsp;|&nbsp;
+         AI confidence: 100.0%</small>
+<p><b>Violations:</b></p><ul><li class='violation'>Line 4: RBX (callee-saved) used without save [Register Clobber]</li></ul></div></body></html>

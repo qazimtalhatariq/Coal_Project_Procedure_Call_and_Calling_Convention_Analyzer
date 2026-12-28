@@ -1,0 +1,17 @@
+======================================================================
+  AI-BASED ASSEMBLY CALLING-CONVENTION ANALYZER - REPORT
+  File: samples/correct_1.s
+  Date: 2026-12-29 01:36:56
+======================================================================
+
+SUMMARY:
+  Total functions analyzed : 1
+  ABI Compliant (SAFE)     : 1
+  Violations found (RISKY) : 0
+
+----------------------------------------------------------------------
+Function: add_numbers
+Instructions: 8
+AI Classification: SAFE (confidence: 100.0%)
+STATUS: ABI COMPLIANT
+======================================================================

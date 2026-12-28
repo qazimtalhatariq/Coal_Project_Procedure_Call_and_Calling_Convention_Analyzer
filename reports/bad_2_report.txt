@@ -1,0 +1,23 @@
+======================================================================
+  AI-BASED ASSEMBLY CALLING-CONVENTION ANALYZER - REPORT
+  File: samples/bad_2.s
+  Date: 2026-12-29 01:36:55
+======================================================================
+
+SUMMARY:
+  Total functions analyzed : 2
+  ABI Compliant (SAFE)     : 1
+  Violations found (RISKY) : 1
+
+----------------------------------------------------------------------
+Function: misaligned_call
+Instructions: 9
+AI Classification: RISKY (confidence: 100.0%)
+STATUS: VIOLATIONS FOUND (1)
+   - Line 5: Stack not 16-byte aligned before CALL (offset=24) [Stack Misalignment]
+----------------------------------------------------------------------
+Function: helper_func
+Instructions: 2
+AI Classification: SAFE (confidence: 100.0%)
+STATUS: ABI COMPLIANT
+======================================================================

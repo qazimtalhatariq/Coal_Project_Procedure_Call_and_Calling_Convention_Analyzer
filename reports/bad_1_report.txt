@@ -1,0 +1,18 @@
+======================================================================
+  AI-BASED ASSEMBLY CALLING-CONVENTION ANALYZER - REPORT
+  File: samples/bad_1.s
+  Date: 2026-12-29 01:36:54
+======================================================================
+
+SUMMARY:
+  Total functions analyzed : 1
+  ABI Compliant (SAFE)     : 0
+  Violations found (RISKY) : 1
+
+----------------------------------------------------------------------
+Function: bad_function
+Instructions: 7
+AI Classification: RISKY (confidence: 100.0%)
+STATUS: VIOLATIONS FOUND (1)
+   - Line 4: RBX (callee-saved) used without save [Register Clobber]
+======================================================================
